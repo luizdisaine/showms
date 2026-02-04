@@ -1,0 +1,142 @@
+html, body {
+  height: 100%;
+}
+
+body.simplays {
+  overflow: hidden;
+}
+body.simplays main {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+body.simplays main #bgvid {
+  position: absolute;
+  z-index: 9999;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: fill;
+     object-fit: fill;
+  opacity: 0;
+}
+body.simplays main #stage {
+  position: absolute;
+  z-index: 5;
+  top: 1px;
+  right: 1px;
+  bottom: 1px;
+  left: 1px;
+  overflow: hidden;
+  width: calc(100vw - 2px);
+  height: calc(100vh - 2px);
+}
+body.simplays main #stage .showms {
+  transform: rotate(270deg);
+  transform-origin: top left;
+  width: 100vh;
+  height: 100vw;
+  margin-left: 0;
+  margin-top: 100vh;
+  padding: 4rem;
+}
+body.simplays main #stage .showms img {
+  margin-top: 100%;
+  margin-bottom: 1rem;
+}
+body.simplays main #stage i.fa-play {
+  font-size: 2.5rem;
+  color: #FFF;
+}
+body.simplays main #stage i.fa-play:hover {
+  color: #FFF;
+  text-shadow: 0 0 8px rgb(255, 255, 255);
+}
+body.simplays main .carousel {
+  background-image: url("../img/bg.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-color: #333;
+  background-blend-mode: overlay;
+  width: 100%;
+  height: 100%;
+}
+body.simplays main .carousel .carousel-inner {
+  height: 100%;
+  overflow: hidden;
+}
+body.simplays main .carousel .carousel-inner .carousel-item {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  background-color: #333;
+  display: flex;
+  flex-direction: column;
+}
+body.simplays main .carousel .carousel-inner .carousel-item.image {
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+body.simplays main .carousel .carousel-inner .carousel-item.image img {
+  width: 100% !important;
+  height: 100% !important;
+}
+body.simplays main .carousel .carousel-inner .carousel-item video {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: fill;
+     object-fit: fill;
+}
+body.simplays main .carousel .carousel-inner .carousel-item p {
+  margin: auto;
+  font-weight: 700;
+  color: #FFF;
+  font-size: 4rem;
+  text-align: center;
+}
+body.simplays main .carousel .carousel-inner.loading {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  background-image: url("../img/loading.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+}
+body.simplays main .carousel.clockwise .carousel-item {
+  display: block;
+  transform: rotate(90deg);
+  rotate: 90deg;
+  transform-origin: top left;
+  visibility: visible;
+  width: calc(100vh - 2px);
+  height: calc(100vw - 2px);
+  margin-left: calc(100vw - 1px);
+}
+body.simplays main .carousel.clockwise .carousel-item video, body.simplays main .carousel.clockwise .carousel-item img {
+  margin-bottom: 0;
+}
+body.simplays main .carousel.clockwise .carousel-item video {
+  transform: rotate(90deg);
+  rotate: 90deg;
+}
+body.simplays main .carousel.counterclockwise .carousel-item {
+  display: block;
+  transform: rotate(270deg);
+  rotate: 270deg;
+  transform-origin: top right;
+  visibility: visible;
+  width: calc(100vh - 2px);
+  height: calc(100vw - 2px);
+  margin-left: calc(-100vh + 1px);
+}
+body.simplays main .carousel.counterclockwise .carousel-item video {
+  transform: rotate(270deg);
+  rotate: 270deg;
+}
+body.simplays main .mod {
+  display: hidden;
+}
+body.simplays .copy {
+  margin-top: 100%;
+  font-size: 0.8rem;
+}/*# sourceMappingURL=showms.css.map */

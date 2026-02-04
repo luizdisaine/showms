@@ -1,0 +1,51 @@
+.rss_post {
+  position: relative;
+  background: blue;
+  margin: auto;
+  height: 100vw;
+  width: 100vh;
+}
+.rss_post .content {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+}
+.rss_post .content span {
+  font-size: 2vh;
+  background-color: #FFF;
+  padding: 0.5rem 1rem;
+  color: #CB202F;
+  text-align: right;
+  font-weight: 400;
+}
+.rss_post .content h3 {
+  font-size: 5vh;
+  width: 85%;
+  font-weight: 700;
+  margin: auto auto 0 auto;
+  color: #FFF;
+  background-color: #CB202F;
+  padding: 0.5rem;
+  line-height: 1.3em;
+}
+.rss_post .content img {
+  width: 85%;
+  margin: 2rem auto auto auto;
+  border: solid 1.25rem #FFF;
+  box-shadow: 1rem 1rem 3rem rgba(0, 0, 0, 0.5);
+}
+.rss_post .bg-image {
+  background-color: #CCC;
+  background-blend-mode: multiply;
+  z-index: 500;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  filter: blur(15px) grayscale(0.7);
+  transform: scale(1.2);
+}/*# sourceMappingURL=rss.css.map */

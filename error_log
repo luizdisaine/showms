@@ -1,0 +1,4 @@
+[25-Jul-2025 08:20:19 America/New_York] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/simplays/public_html/wp-content/themes/simplays-one/index.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/simplays/public_html/wp-content/themes/simplays-one/index.php on line 2
